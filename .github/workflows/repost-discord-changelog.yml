@@ -22,6 +22,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Checkout shared scripts
+        uses: actions/checkout@v4
+        with:
+          repository: TortoiseBots/gh-workflows
+          ref: main
+          path: .gh-workflows
+
       - name: Extract the release section
         env:
           TAG: ${{ inputs.release_tag }}
@@ -50,12 +57,12 @@ jobs:
 
       - name: Post the changelog to Discord
         env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_RELEASES_WEBHOOK_URL: ${{ secrets.DISCORD_RELEASES_WEBHOOK_URL }}
         run: |
-          python3 tools/post_discord_changelog.py \
-            --notes /tmp/discord_notes.md \
-            --title "TortoiseBotsManager ${{ inputs.release_tag }}" \
+          python3 .gh-workflows/scripts/discord_post.py \
+            --name TortoiseBotsManager \
+            --repo "${{ github.repository }}" \
             --tag "${{ inputs.release_tag }}" \
-            --repo "TortoiseBots/TortoiseBotsManager" \
-            --thread-id "1576937753688412241" \
-            --username "TortoiseBotsManager Releases"
+            --notes /tmp/discord_notes.md \
+            --thread-id "${{ vars.DISCORD_RELEASES_THREAD_ID }}" \
+            --zip TortoiseBotsManager.zip
