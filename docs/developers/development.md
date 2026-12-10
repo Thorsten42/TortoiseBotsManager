@@ -106,5 +106,5 @@ The **Generate Changelog & Release** workflow (manual, owner only) runs the test
 ## Keeping in step with the module
 
 - The module defines every command and `TBM:` line ([protocol](protocol.md)). Change the module first, then the addon.
-- When a button, tab or tooltip changes, update the matching page in `docs/play/` and the module's [addon page](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/addon.md) if players see the difference.
+- When a button, tab or tooltip changes, update the matching page in `docs/play/` and the module's [addon page](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/addon.md) if players see the difference.
 - New server-gated features need a capability token, so the addon stays usable on older servers.

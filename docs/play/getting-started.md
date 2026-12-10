@@ -15,11 +15,11 @@ relates_to:
 ## Requirements
 
 - A **Vanilla 1.12 (11200)** client for Tortoise WoW 1.18.1.
-- A server running the [TortoiseBots](https://github.com/Sagiroth/TortoiseBots) module. Without it the buttons do nothing. Server side setup: [module Getting Started](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/getting-started.md).
+- A server running the [TortoiseBots](https://gitlab.com/tortoisebots/TortoiseBots) module. Without it the buttons do nothing. Server side setup: [module Getting Started](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/getting-started.md).
 
 ## Install
 
-1. Download `TortoiseBotsManager.zip` from the [latest release](https://github.com/Sagiroth/TortoiseBotsManager/releases/latest).
+1. Download `TortoiseBotsManager.zip` from the [latest release](https://gitlab.com/tortoisebots/TortoiseBotsManager/-/releases/latest).
 2. Extract it into `World of Warcraft/Interface/AddOns/`. The result must be `Interface/AddOns/TortoiseBotsManager/TortoiseBotsManager.toc`, not a folder inside a folder.
 3. Start the game and type `/tbm`, or click the minimap button.
 
@@ -32,7 +32,7 @@ After an update, quit and restart the client. WoW only loads newly added addon f
 3. Click **Invite**. Once it joins your group it shows up on **Party** and follows you.
 4. Go to **Fight** and target an enemy: **Attack**, **Pull**, **Stop**.
 
-You can also hire mercenaries at inn recruiters; they appear in your party the same way. See [roster and hiring](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/roster-and-hiring.md) in the module docs.
+You can also hire mercenaries at inn recruiters; they appear in your party the same way. See [roster and hiring](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/roster-and-hiring.md) in the module docs.
 
 ## Who an order goes to
 

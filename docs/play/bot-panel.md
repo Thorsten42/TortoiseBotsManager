@@ -19,7 +19,7 @@ One window per bot for its gear and habits. Open it with:
 - the small button next to the target frame (only when your target is one of your bots), or the **Open bot controls for target** key binding,
 - `/tbm bags <name>` (or `/tbm bags` with the bot targeted).
 
-Everything shown comes from the server; each click sends one request and the server answers with fresh state. Module: [bot panel commands](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/bot-panel.md#bot-panel-commands).
+Everything shown comes from the server; each click sends one request and the server answers with fresh state. Module: [bot panel commands](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/bot-panel.md#bot-panel-commands).
 
 ## Tabs
 
@@ -49,7 +49,7 @@ With the `armory` capability the Gear tab also answers `.bot armory <bot>` when 
 | Put to bank | The bot stores it in its bank. | same |
 | Destroy | Destroys it. Asks first; cannot be undone. | same |
 
-Module: [item equip](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/bot-panel.md#bot-item-equip), [unequip](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/bot-panel.md#bot-item-unequip), [give](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/bot-panel.md#bot-item-give), [trade](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/bot-panel.md#bot-item-trade).
+Module: [item equip](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/bot-panel.md#bot-item-equip), [unequip](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/bot-panel.md#bot-item-unequip), [give](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/bot-panel.md#bot-item-give), [trade](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/bot-panel.md#bot-item-trade).
 
 ### Behaviour switches
 
@@ -73,7 +73,7 @@ A spec change from the role buttons resets every switch to the new spec's
 defaults (Off-heal on for a damage spec, Off-DPS on for a healer). Class
 choices and the focus mark are kept.
 
-Module: [`.bot behavior`](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/bot-panel.md#bot-behavior).
+Module: [`.bot behavior`](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/bot-panel.md#bot-behavior).
 
 ### Focus mark
 
@@ -84,7 +84,7 @@ name, because focus fire would break the crowd control. When the bot's mark
 is on no mob it takes Skull. **Focus Skull** and the dungeon run put every
 bot back on Skull, and the button shows that as soon as the server reports
 it. Hidden on healers and on servers without the `focus-mark` capability.
-Sends `.bot focus <bot> <mark>`. Module: [`.bot focus`](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-focus).
+Sends `.bot focus <bot> <mark>`. Module: [`.bot focus`](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-focus).
 
 ### Class choices
 
@@ -137,10 +137,10 @@ Hovering a [guild bot's row](party-roster-guild.md#guild-tab) shows its skills (
 
 | Button | What it does | Sends | Module |
 | :--- | :--- | :--- | :--- |
-| Trade | Opens a trade window; put items or gold in and accept, the bot accepts on its own. | `.bot item <bot> trade` | [trade](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/bot-panel.md#bot-item-trade) |
-| Refresh | Reload gear, readiness, bags, behaviour, totems, conjured goods and professions. | `.bot inv <bot>`, `.bot armory <bot>`, `.bot totem <bot> status`, `.bot professions <bot>` | [inv](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/bot-panel.md#bot-inv) |
-| Upkeep | Restock food, drink, reagents, ammo and repairs. Bot must be online. | `.bot maintenance <bot>` | [maintenance](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/roster-and-hiring.md#bot-maintenance) |
-| AutoGear | Equip the best gear the bot already has in its bags. | `.bot autogear <bot>` | [autogear](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/roster-and-hiring.md#bot-autogear) |
+| Trade | Opens a trade window; put items or gold in and accept, the bot accepts on its own. | `.bot item <bot> trade` | [trade](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/bot-panel.md#bot-item-trade) |
+| Refresh | Reload gear, readiness, bags, behaviour, totems, conjured goods and professions. | `.bot inv <bot>`, `.bot armory <bot>`, `.bot totem <bot> status`, `.bot professions <bot>` | [inv](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/bot-panel.md#bot-inv) |
+| Upkeep | Restock food, drink, reagents, ammo and repairs. Bot must be online. | `.bot maintenance <bot>` | [maintenance](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/roster-and-hiring.md#bot-maintenance) |
+| AutoGear | Equip the best gear the bot already has in its bags. | `.bot autogear <bot>` | [autogear](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/roster-and-hiring.md#bot-autogear) |
 | NPC | NPC errands (below). | | |
 | Bank | Bank and mailbox lists (below). | | |
 

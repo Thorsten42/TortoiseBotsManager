@@ -30,7 +30,7 @@ One row per party member: class icon and colour, level, HP and mana bars with st
 | Warlock | Affliction, Demonology, Destruction |
 | Druid | Feral Bear, Feral Cat, Restoration, Balance |
 
-Every pick sends `.bot role <bot> <spec>` (for example `protection`, `arms`, `holy`, `shadow`, `bear`; the shaman Enh Tank sends `tank`), so the server rebuilds the bot's whole kit, off-spec default included. That also puts the bot's [behaviour switches](bot-panel.md#behaviour-switches) back to the spec's defaults and gives the bot a fixed role; class choices and the focus mark are kept. Module: [`.bot role`](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/roster-and-hiring.md#bot-role).
+Every pick sends `.bot role <bot> <spec>` (for example `protection`, `arms`, `holy`, `shadow`, `bear`; the shaman Enh Tank sends `tank`), so the server rebuilds the bot's whole kit, off-spec default included. That also puts the bot's [behaviour switches](bot-panel.md#behaviour-switches) back to the spec's defaults and gives the bot a fixed role; class choices and the focus mark are kept. Module: [`.bot role`](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/roster-and-hiring.md#bot-role).
 
 **Your own row** picks the role *you* fill for your bots (Tank, Healer, DPS), sent as `.bot role self <role>`. It does not change your spec.
 
@@ -75,14 +75,14 @@ Tick rows and use the bar below. Mixed selections only act on the rows where the
 
 | Button | What it does | Sends | Module |
 | :--- | :--- | :--- | :--- |
-| Login | Log selected offline alts in as bots. On an alt-bot playing alone, take it back as your companion. | `.bot add <name>` | [add](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/roster-and-hiring.md#bot-add) |
-| Logout | Log selected bots out. | `.bot logout <name>` | [roster](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/roster-and-hiring.md#bot-roster) |
-| Invite | Invite selected online bots to your group. | `.bot invite <name>` | [invite](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/roster-and-hiring.md#bot-invite) |
-| Kick | Remove selected bots from your group. | `.bot uninvite <name>` | [uninvite](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/roster-and-hiring.md#bot-uninvite) |
-| Summon | Summon selected online bots to you. | `.bot summon <name>` | [summon](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/roster-and-hiring.md#bot-summon) |
+| Login | Log selected offline alts in as bots. On an alt-bot playing alone, take it back as your companion. | `.bot add <name>` | [add](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/roster-and-hiring.md#bot-add) |
+| Logout | Log selected bots out. | `.bot logout <name>` | [roster](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/roster-and-hiring.md#bot-roster) |
+| Invite | Invite selected online bots to your group. | `.bot invite <name>` | [invite](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/roster-and-hiring.md#bot-invite) |
+| Kick | Remove selected bots from your group. | `.bot uninvite <name>` | [uninvite](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/roster-and-hiring.md#bot-uninvite) |
+| Summon | Summon selected online bots to you. | `.bot summon <name>` | [summon](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/roster-and-hiring.md#bot-summon) |
 | Fill party | Invite online bots until the party has 5. No selection needed. | `.bot invite <name>` per bot | |
 
-Alts that play on their own in the world are marked as alt-bots. Module: [alt-bots](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/roster-and-hiring.md#alt-bots-autonomous-alts).
+Alts that play on their own in the world are marked as alt-bots. Module: [alt-bots](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/roster-and-hiring.md#alt-bots-autonomous-alts).
 
 The selection actions fill the bottom row; **Fill party** and **Alt summary** sit above them on the right, since they need no selection.
 
@@ -114,7 +114,7 @@ With a mailbox open, the window also shows a **Send missing items** button: it f
 - **Per row:** the backpack button for the [bot panel](bot-panel.md) sits left of the name. The right-hand side has, in one line, the role cycler (`.bot role`), **Order** for the [order window](#guild-orders) and, while the bot has an order, a **...** button. **...** (or a right-click on the row, always) opens a menu with **Release** to send the bot back to the wandering pool (`/gkick`), **Cancel order** and, on a sub-order, **Move sub-order**; each keeps its confirmation.
 - **Bar:** tick rows, then **Invite** (to your party; a full party becomes a raid) or **Summon**. **Fill raid** invites online claimed bots until the raid has 40. **Sync** refreshes the list. **Orders** opens the active-orders window (below). **Guild order** opens the guild-wide order search.
 
-Module: [autonomous guilds](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/world/social.md#autonomous-guild-formation).
+Module: [autonomous guilds](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/world/social.md#autonomous-guild-formation).
 
 ## Armory tab
 
@@ -135,4 +135,4 @@ Shown only while you are in a raid. Orders go to your bots in the raid, or to yo
 | Custom tactics on/off | Scripted boss moves for Emerald Sanctum, Lower Karazhan and Karazhan Crypt. Turn off to steer the bots yourself. | `.bot action raid custom on\|off` |
 | Check | Ask every bot whether custom tactics are on. | `.bot action raid custom status` |
 
-The tab also lists the boss tactics each bot has loaded. Bots switch to boss tactics on their own in supported raids; these buttons are the manual extras. Module: [raid actions](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-raid-tankface), [raid tactics](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/dungeons-and-raids.md#raid-tactics--boss-mechanics).
+The tab also lists the boss tactics each bot has loaded. Bots switch to boss tactics on their own in supported raids; these buttons are the manual extras. Module: [raid actions](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-raid-tankface), [raid tactics](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/dungeons-and-raids.md#raid-tactics--boss-mechanics).

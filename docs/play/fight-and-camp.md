@@ -14,7 +14,7 @@ relates_to:
 
 **Fight** holds what you use during a pull, **Camp** what you use between pulls. Each button sends one command to your party, or to your targeted bot (see [who an order goes to](getting-started.md#who-an-order-goes-to)). Downtime is the exception: it sends `.bot downtime`, a direct command for your own alts only. The last column links to the module page that explains how the bots carry it out.
 
-Module docs base: [party actions](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md).
+Module docs base: [party actions](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md).
 
 ## Fight tab
 
@@ -22,21 +22,21 @@ Module docs base: [party actions](https://github.com/Sagiroth/TortoiseBots/blob/
 
 | Button | What it does | Sends | Module |
 | :--- | :--- | :--- | :--- |
-| Attack | Bots attack your target. Needs an enemy target. | `.bot action attack` | [attack](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-attack) |
-| Stop | Stop attacking, clear targets, back to formation. | `.bot action stop` | [stop](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-stop) |
-| Interrupt | Bots with a kick, pummel or counterspell interrupt the target's cast. | `.bot action interrupt` | [interrupt](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-interrupt) |
-| Flee | Disengage and run behind you until the next order. | `.bot action flee` | [flee](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-flee) |
+| Attack | Bots attack your target. Needs an enemy target. | `.bot action attack` | [attack](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-attack) |
+| Stop | Stop attacking, clear targets, back to formation. | `.bot action stop` | [stop](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-stop) |
+| Interrupt | Bots with a kick, pummel or counterspell interrupt the target's cast. | `.bot action interrupt` | [interrupt](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-interrupt) |
+| Flee | Disengage and run behind you until the next order. | `.bot action flee` | [flee](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-flee) |
 
 ### Pull and focus
 
 | Button | What it does | Sends | Module |
 | :--- | :--- | :--- | :--- |
-| Pull | The tank pulls your target; the others wait the **pull timer** (0–60 s, default 10) before joining. | `.bot action pull <s>` | [pull](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-pull) |
-| Pullback | The tank pulls and runs back to you; the others wait the **pullback timer** (default 3 s) after it is back. | `.bot action pullback <s>` | [pullback](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-pullback) |
-| End pull | Calls off the current pull. | `.bot action end pull` | [end pull](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-end-pull) |
-| My pull | Bots hold fire until your pull reaches them (or a few seconds after you enter combat). Needs the `engage` capability; needs no target. | `.bot action engage` | [engage](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-engage) |
-| Focus Skull | Everyone burns the Skull target. | `.bot action focus skull` | [focus skull](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-focus-skull) |
-| CC Mark | Opens the marks panel: give each raid mark to one bot for crowd control, clear one mark or all. Party rows show each bot's mark. | `.bot action cc <mark> <bot>`, `cc clear [bot]` | [cc](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-cc) |
+| Pull | The tank pulls your target; the others wait the **pull timer** (0–60 s, default 10) before joining. | `.bot action pull <s>` | [pull](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-pull) |
+| Pullback | The tank pulls and runs back to you; the others wait the **pullback timer** (default 3 s) after it is back. | `.bot action pullback <s>` | [pullback](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-pullback) |
+| End pull | Calls off the current pull. | `.bot action end pull` | [end pull](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-end-pull) |
+| My pull | Bots hold fire until your pull reaches them (or a few seconds after you enter combat). Needs the `engage` capability; needs no target. | `.bot action engage` | [engage](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-engage) |
+| Focus Skull | Everyone burns the Skull target. | `.bot action focus skull` | [focus skull](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-focus-skull) |
+| CC Mark | Opens the marks panel: give each raid mark to one bot for crowd control, clear one mark or all. Party rows show each bot's mark. | `.bot action cc <mark> <bot>`, `cc clear [bot]` | [cc](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-cc) |
 
 The timers are `-`/`+` controls under the pull buttons (shift-click steps by 5) and are saved per character. A server that does not advertise `pull-seconds` gets the plain command without seconds.
 
@@ -51,9 +51,9 @@ The timers are `-`/`+` controls under the pull buttons (shift-click steps by 5) 
 | Free | Leave guard posts and move freely. | `.bot action free` |
 | Use | Stand next to a lever, door or chest: the bot walks over and uses it (shown when the server advertises `use-object`). | `.bot action use` |
 
-Follow, Stay, Guard and Free stay lit while that mode is active, read from the server's live bot state. Module: [follow](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-follow), [stay](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-stay), [come](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-come), [guard](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-guard), [free](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-free), [use](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-use).
+Follow, Stay, Guard and Free stay lit while that mode is active, read from the server's live bot state. Module: [follow](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-follow), [stay](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-stay), [come](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-come), [guard](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-guard), [free](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-free), [use](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-use).
 
-**Combat stance** pills (`.bot action stance <name>`, [stance](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-stance)):
+**Combat stance** pills (`.bot action stance <name>`, [stance](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-stance)):
 
 | Pill | Where melee stands |
 | :--- | :--- |
@@ -68,15 +68,15 @@ On/off for the whole party. Each shows the real state from the server with a lam
 
 | Switch | What it does | Sends | Module |
 | :--- | :--- | :--- | :--- |
-| AoE | DPS bots may use area spells (still held next to a crowd-controlled mob). | `.bot action aoe on\|off` | [aoe](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-aoe) |
-| Auto CC | Bots sheep or sap a loose add that hits your healer. Your marks always win. | `.bot action auto cc on\|off` | [auto cc](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-auto-cc) |
-| Sap | Rogues open with Sap on the pull target. Needs a rogue. | `.bot action sap on\|off` | [sap](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-sap) |
-| Spread | Bots keep distance from each other against area damage. | `.bot behavior party spread on\|off` | [behavior](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/bot-panel.md#bot-behavior) |
-| Loot | Bots loot corpses after a fight. | `.bot action loot on\|off` | [loot](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-loot) |
+| AoE | DPS bots may use area spells (still held next to a crowd-controlled mob). | `.bot action aoe on\|off` | [aoe](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-aoe) |
+| Auto CC | Bots sheep or sap a loose add that hits your healer. Your marks always win. | `.bot action auto cc on\|off` | [auto cc](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-auto-cc) |
+| Sap | Rogues open with Sap on the pull target. Needs a rogue. | `.bot action sap on\|off` | [sap](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-sap) |
+| Spread | Bots keep distance from each other against area damage. | `.bot behavior party spread on\|off` | [behavior](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/bot-panel.md#bot-behavior) |
+| Loot | Bots loot corpses after a fight. | `.bot action loot on\|off` | [loot](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-loot) |
 
 ### Tactics
 
-One-click strategy toggles (`.bot strategy ~<name>`, [strategy](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-strategy)):
+One-click strategy toggles (`.bot strategy ~<name>`, [strategy](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-strategy)):
 
 | Button | What it does |
 | :--- | :--- |
@@ -91,19 +91,19 @@ The **Gear & bags** button opens the [bot panel](bot-panel.md) of your targeted 
 
 | Button | What it does | Sends | Module |
 | :--- | :--- | :--- | :--- |
-| Rest | Eat and drink until full. | `.bot action rest` | [rest](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-rest) |
-| Ready Check | Starts the game's ready check and asks bots if they are ready (health, mana, debuffs). | `.bot action ready` | [ready](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-ready) |
-| Repair | Repair at a nearby repair npc (field repair bots too). | `.bot action repair` | [repair](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-repair) |
-| Sell junk | Sell grey items. | `.bot action sell` | [sell](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-sell) |
-| Train | Learn what the targeted class trainer offers. | `.bot action learn` | [learn](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-learn) |
-| Downtime | Own alt runs trainer, vendor and repair errands, then comes back. Needs the `downtime` capability; hires and pool bots are refused. | `.bot downtime` | [downtime](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-downtime) |
-| Release / Corpse run | Dead bots release spirit; once they are ghosts the button turns into Corpse run. | `.bot action release` / `corpse run` | [release](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-release), [corpse run](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-corpse-run) |
-| Rebuff | Re-cast missing group buffs. | `.bot action rebuff` | [rebuff](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-action-rebuff) |
-| Reset tactics | Clear your strategy changes back to defaults. | `.bot strategy reset` | [strategy](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-strategy) |
+| Rest | Eat and drink until full. | `.bot action rest` | [rest](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-rest) |
+| Ready Check | Starts the game's ready check and asks bots if they are ready (health, mana, debuffs). | `.bot action ready` | [ready](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-ready) |
+| Repair | Repair at a nearby repair npc (field repair bots too). | `.bot action repair` | [repair](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-repair) |
+| Sell junk | Sell grey items. | `.bot action sell` | [sell](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-sell) |
+| Train | Learn what the targeted class trainer offers. | `.bot action learn` | [learn](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-learn) |
+| Downtime | Own alt runs trainer, vendor and repair errands, then comes back. Needs the `downtime` capability; hires and pool bots are refused. | `.bot downtime` | [downtime](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-downtime) |
+| Release / Corpse run | Dead bots release spirit; once they are ghosts the button turns into Corpse run. | `.bot action release` / `corpse run` | [release](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-release), [corpse run](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-corpse-run) |
+| Rebuff | Re-cast missing group buffs. | `.bot action rebuff` | [rebuff](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-action-rebuff) |
+| Reset tactics | Clear your strategy changes back to defaults. | `.bot strategy reset` | [strategy](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-strategy) |
 
 ### Formations
 
-Ten formations in two pill rows, with a one-line description of the active one. Sends `.bot formation <name>` (or for the targeted bot only). Module: [formation](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/party-actions.md#bot-formation).
+Ten formations in two pill rows, with a one-line description of the active one. Sends `.bot formation <name>` (or for the targeted bot only). Module: [formation](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/party-actions.md#bot-formation).
 
 | Formation | Use it for |
 | :--- | :--- |
