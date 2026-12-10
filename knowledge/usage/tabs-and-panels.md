@@ -7,10 +7,10 @@ status: stable
 generated: { by: "antigravity/gemini", at: "2026-11-25T14:55:00Z" }
 sources:
   - id: features-doc
-    resource: https://github.com/TortoiseBots/TortoiseBotsManager/blob/main/docs/play/features.md
+    resource: https://gitlab.com/tortoisebots/TortoiseBotsManager/-/blob/main/docs/play/features.md
     title: Addon features overview
   - id: controls-doc
-    resource: https://github.com/TortoiseBots/TortoiseBotsManager/blob/main/docs/play/controls.md
+    resource: https://gitlab.com/tortoisebots/TortoiseBotsManager/-/blob/main/docs/play/controls.md
     title: Mini bar, key bindings, and slash commands
 ---
 

@@ -12,7 +12,7 @@ relates_to:
 
 # TortoiseBotsManager Documentation
 
-TortoiseBotsManager (TBM, `/tbm`) is the in-game window for the [TortoiseBots](https://github.com/Sagiroth/TortoiseBots) module. Every button sends one module command; the server decides what happens and answers. These pages describe the addon side. The bot behaviour behind each button is documented in the [module docs](https://github.com/Sagiroth/TortoiseBots/tree/main/docs).
+TortoiseBotsManager (TBM, `/tbm`) is the in-game window for the [TortoiseBots](https://gitlab.com/tortoisebots/TortoiseBots) module. Every button sends one module command; the server decides what happens and answers. These pages describe the addon side. The bot behaviour behind each button is documented in the [module docs](https://gitlab.com/tortoisebots/TortoiseBots/-/tree/main/docs).
 
 ## Start here
 

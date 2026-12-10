@@ -2,7 +2,7 @@
 ## Title: |cffd8a657TortoiseBots|r |cffffffffManager|r
 ## Notes: Manager for your server-owned TortoiseBots — actions, lifecycle, and roster state.
 ## Author: Sagiroth
-## X-Website: https://github.com/Sagiroth/TortoiseBotsManager
+## X-Website: https://gitlab.com/tortoisebots/TortoiseBotsManager
 ## Version: 2.6.0
 ## SavedVariables: TortoiseBotsDB
 

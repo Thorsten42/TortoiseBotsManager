@@ -7,10 +7,10 @@ status: stable
 generated: { by: "antigravity/gemini", at: "2026-11-25T14:55:00Z" }
 sources:
   - id: protocol-doc
-    resource: https://github.com/TortoiseBots/TortoiseBotsManager/blob/main/docs/developers/protocol.md
+    resource: https://gitlab.com/tortoisebots/TortoiseBotsManager/-/blob/main/docs/developers/protocol.md
     title: Addon-to-module protocol specification
   - id: dev-doc
-    resource: https://github.com/TortoiseBots/TortoiseBotsManager/blob/main/docs/developers/development.md
+    resource: https://gitlab.com/tortoisebots/TortoiseBotsManager/-/blob/main/docs/developers/development.md
     title: Development, tests, and releases
 ---
 

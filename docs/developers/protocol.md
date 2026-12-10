@@ -11,7 +11,7 @@ relates_to:
 
 # Addon Protocol
 
-The module owns the protocol; this page lists what the addon uses. The full grammar is in the module's [addon page](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/addon.md#synchronization-streams) and [host API](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/developers/host-api.md#addon-command-transport). If the two disagree, the module wins and the addon is fixed.
+The module owns the protocol; this page lists what the addon uses. The full grammar is in the module's [addon page](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/addon.md#synchronization-streams) and [host API](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/developers/host-api.md#addon-command-transport). If the two disagree, the module wins and the addon is fixed.
 
 ## Transport
 

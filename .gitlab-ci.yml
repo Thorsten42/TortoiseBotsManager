@@ -1,0 +1,12 @@
+stages: [deploy]
+
+include:
+  - project: tortoisebots/gh-workflows
+    ref: main
+    file: gitlab/release.yml
+
+variables:
+  RELEASE_NAME: TortoiseBotsManager
+  TOC: TortoiseBotsManager.toc
+  VERSION_LUA: Constants.lua
+  TEST_COMMAND: apk add --no-cache lua5.1 >/dev/null && lua5.1 tests/regression.lua . && lua5.1 tests/lua50_syntax.lua . && lua5.1 tests/lint.lua . && lua5.1 tests/lint_selftest.lua . && sh tests/ui_smoke.sh .

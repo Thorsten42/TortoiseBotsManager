@@ -11,11 +11,11 @@ relates_to:
 
 # Dungeon Run (Preview)
 
-The **Dungeon** tab lets your bots run a dungeon from a stored plan. It drives the module's [run leader](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/commander.md#run-leader-bot-run).
+The **Dungeon** tab lets your bots run a dungeon from a stored plan. It drives the module's [run leader](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/commander.md#run-leader-bot-run).
 
 ## When it shows up
 
-Only when the server advertises the `dungeon-run` capability, which needs [`AiPlayerbot.DungeonSelfClear`](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/server/settings/dungeons-raids.md#aiplayerbotdungeonselfclear) and [`AiPlayerbot.RemoteCommander`](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/server/settings/performance.md#aiplayerbotremotecommander) on. Without it there is no tab, no window and nothing is sent.
+Only when the server advertises the `dungeon-run` capability, which needs [`AiPlayerbot.DungeonSelfClear`](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/server/settings/dungeons-raids.md#aiplayerbotdungeonselfclear) and [`AiPlayerbot.RemoteCommander`](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/server/settings/performance.md#aiplayerbotremotecommander) on. Without it there is no tab, no window and nothing is sent.
 
 ## Two ways to run
 
@@ -38,4 +38,4 @@ The tab explains both, shows the current run, and has **Open run window**.
 
 **Bots lead:** any order you give the party (buttons, `.bot`, whispers) pauses the run until **Resume**; the window and status line say so. **I lead:** your orders never pause the run.
 
-Module: [run leader details](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/dungeon-run-leader.md), [commander bind](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/commander.md#bot-commander-bind), [cmd enter](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/commander.md#bot-cmd-enter).
+Module: [run leader details](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/dungeon-run-leader.md), [commander bind](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/commander.md#bot-commander-bind), [cmd enter](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/commander.md#bot-cmd-enter).

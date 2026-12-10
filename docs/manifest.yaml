@@ -6,7 +6,7 @@ description: >-
   what every tab and button does, which TortoiseBots module command it sends,
   and the addon protocol it reads.
 
-module_docs: https://github.com/Sagiroth/TortoiseBots/tree/main/docs
+module_docs: https://gitlab.com/tortoisebots/TortoiseBots/-/tree/main/docs
 
 entrypoints:
   human_quickstart: play/getting-started.md

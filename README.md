@@ -2,18 +2,18 @@
 
 # TortoiseBots Manager
 
-[![Latest release](https://img.shields.io/github/v/release/Sagiroth/TortoiseBotsManager?label=release&logo=github)](https://github.com/Sagiroth/TortoiseBotsManager/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/Sagiroth/TortoiseBotsManager?label=release&logo=github)](https://gitlab.com/tortoisebots/TortoiseBotsManager/-/releases/latest)
 [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sagiroth)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/FT2rZcXm3)
 
-The in-game control panel (`/tbm`) for [TortoiseBots](https://github.com/Sagiroth/TortoiseBots) on **Tortoise WoW 1.18.1** (Vanilla 1.12 / `11200`). Log your alts in as bots, group them, and issue orders quietly via addon messages instead of typing `.bot` commands.
+The in-game control panel (`/tbm`) for [TortoiseBots](https://gitlab.com/tortoisebots/TortoiseBots) on **Tortoise WoW 1.18.1** (Vanilla 1.12 / `11200`). Log your alts in as bots, group them, and issue orders quietly via addon messages instead of typing `.bot` commands.
 
 > [!IMPORTANT]
-> Requires a server running [TortoiseBots](https://github.com/Sagiroth/TortoiseBots). New to TortoiseBots? Start with its [Getting Started](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/getting-started.md) guide.
+> Requires a server running [TortoiseBots](https://gitlab.com/tortoisebots/TortoiseBots). New to TortoiseBots? Start with its [Getting Started](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/getting-started.md) guide.
 
 ## Install
 
-1. Download `TortoiseBotsManager.zip` from the [latest release](https://github.com/Sagiroth/TortoiseBotsManager/releases/latest).
+1. Download `TortoiseBotsManager.zip` from the [latest release](https://gitlab.com/tortoisebots/TortoiseBotsManager/-/releases/latest).
 2. Extract it into `World of Warcraft/Interface/AddOns/TortoiseBotsManager` (not nested twice).
 3. Restart the client fully (WoW loads new addon files only on a full restart, not `/reload`) and run `/tbm`.
 
@@ -35,10 +35,10 @@ The in-game control panel (`/tbm`) for [TortoiseBots](https://github.com/Sagirot
 Made by **Sagiroth**. Forks, repacks, bundles, and videos are welcome — please credit it and keep the in-addon credit (window header, load message, `/tbm help`):
 
 ```text
-TortoiseBots + TBM addon by Sagiroth — https://github.com/Sagiroth/TortoiseBots
+TortoiseBots + TBM addon by Sagiroth — https://gitlab.com/tortoisebots/TortoiseBots
 ```
 
-Optional support: [**Ko-fi**](https://ko-fi.com/sagiroth). Bugs and ideas: [issues](https://github.com/Sagiroth/TortoiseBotsManager/issues) or [Discord](https://discord.gg/FT2rZcXm3).
+Optional support: [**Ko-fi**](https://ko-fi.com/sagiroth). Bugs and ideas: [issues](https://gitlab.com/tortoisebots/TortoiseBotsManager/issues) or [Discord](https://discord.gg/FT2rZcXm3).
 
 ## Licence
 

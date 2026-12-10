@@ -48,7 +48,7 @@ Under **Key Bindings → TortoiseBots Manager** in the game menu:
 | `/tbm list` | Ask the server for a fresh roster |
 | `/tbm help` | List the commands |
 
-Hand-typed `.bot` commands keep working next to the addon. Module: [all commands](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/README.md).
+Hand-typed `.bot` commands keep working next to the addon. Module: [all commands](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/README.md).
 
 ## Minimap button
 
@@ -62,7 +62,7 @@ Left-click opens or closes the window, right-click refreshes the roster, middle-
 
 The window header shows the addon version once, next to the title, and under it the credit and, when the server module reports a semantic version (`1.12.0`), that version. The footer at the bottom of the window is the status line: the last reply or reason, green when it worked, red when it did not.
 
-**Info** in the window header shows what the server has switched on (dungeon runs, hiring, world buffs and more) and the module version. The **All** tab searches every bot setting by name. Sends `.bot features` and `.bot features all <text>`. Module: [`.bot features`](https://github.com/Sagiroth/TortoiseBots/blob/main/docs/play/commands/bot-panel.md#bot-features).
+**Info** in the window header shows what the server has switched on (dungeon runs, hiring, world buffs and more) and the module version. The **All** tab searches every bot setting by name. Sends `.bot features` and `.bot features all <text>`. Module: [`.bot features`](https://gitlab.com/tortoisebots/TortoiseBots/-/blob/main/docs/play/commands/bot-panel.md#bot-features).
 
 ## Log tab
 
