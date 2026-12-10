@@ -2,9 +2,9 @@
 
 All notable changes to TortoiseBotsManager are documented here.
 
-## v0.1.0-beta (2026-12-07)
+## v2.6.0 (2026-12-10)
 
-**Full Changelog**: https://github.com/TortoiseBots/TortoiseBotsManager/compare/v2.5.2...v0.1.0-beta
+**Full Changelog**: https://github.com/TortoiseBots/TortoiseBotsManager/compare/v2.5.2...v2.6.0
 
 ---
 
