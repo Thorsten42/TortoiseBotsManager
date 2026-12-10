@@ -3,7 +3,7 @@
 ## Notes: Manager for your server-owned TortoiseBots — actions, lifecycle, and roster state.
 ## Author: Sagiroth
 ## X-Website: https://gitlab.com/tortoisebots/TortoiseBotsManager
-## Version: 0.1.0-beta
+## Version: 2.6.0
 ## SavedVariables: TortoiseBotsDB
 
 Constants.lua
