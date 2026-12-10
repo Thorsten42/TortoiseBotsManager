@@ -2,6 +2,12 @@
 
 All notable changes to TortoiseBotsManager are documented here.
 
+## v2.6.1 (2026-12-10)
+
+- Move to GitLab: links, release CI (!108)
+
+---
+
 ## v2.6.0 (2026-12-10)
 
 **Full Changelog**: https://github.com/TortoiseBots/TortoiseBotsManager/compare/v2.5.2...v2.6.0
