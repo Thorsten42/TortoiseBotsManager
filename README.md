@@ -1,5 +1,3 @@
-<img width="2752" height="1536" alt="TortoiseBots Manager" src="https://github.com/user-attachments/assets/b476935c-4892-42fb-832b-d6ba4d207cbc" />
-
 # TortoiseBots Manager
 
 [![Latest release](https://img.shields.io/github/v/release/Sagiroth/TortoiseBotsManager?label=release&logo=github)](https://gitlab.com/tortoisebots/TortoiseBotsManager/-/releases/latest)
@@ -23,12 +21,6 @@ The in-game control panel (`/tbm`) for [TortoiseBots](https://gitlab.com/tortois
 |---|---|
 | [Knowledge index](knowledge/index.md) | [Tabs, Bot Panel & Mini Mode](knowledge/usage/tabs-and-panels.md), [Protocol & Development](knowledge/developers/protocol-and-dev.md) |
 | [Full guides (`docs/`)](docs/README.md) | [Getting Started](docs/play/getting-started.md), [Features](docs/play/features.md), [Fight & Camp](docs/play/fight-and-camp.md), [Party/Roster/Guild/Raid](docs/play/party-roster-guild.md), [Bot Panel](docs/play/bot-panel.md), [Dungeon Run](docs/play/dungeon-run.md), [Loot History](docs/play/loot-history.md), [Controls](docs/play/controls.md), [Protocol](docs/developers/protocol.md) |
-
-## Screenshots
-
-<img width="485" height="166" alt="TortoiseBots Manager screenshot" src="https://github.com/user-attachments/assets/4f4c7ce6-9f06-4423-81e4-229134ffbdb3" />
-<img width="413" height="371" alt="TortoiseBots Manager screenshot" src="https://github.com/user-attachments/assets/aff0f250-4760-4f2c-9b43-8d7ef89f023c" />
-<img width="653" height="400" alt="TortoiseBots Manager screenshot" src="https://github.com/user-attachments/assets/ead1050e-9b3d-4e15-9fa1-5868cb3c0da0" />
 
 ## Credit & Support
 
