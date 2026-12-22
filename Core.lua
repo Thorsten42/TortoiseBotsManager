@@ -322,6 +322,7 @@ end
 local sendQueue = {} -- { {cmd, at} }
 local lastSend = 0
 local capabilitiesRequested = false
+local capabilitiesOwed = false -- a login while dead: asked once alive
 local rosterBatchQueue = {}
 local activeRosterBatch = nil
 local rosterBatchFrame
@@ -335,8 +336,9 @@ end
 
 -- ── Unasked requests ────────────────────────────────────────────────────────
 -- Without the party addon channel a request travels as a chat line, and the
--- client ends AFK for any chat line (autoClearAFK, on by default). So what the
--- addon asks on its own waits while the player is away; clicks still go out.
+-- client ends AFK for any chat line (autoClearAFK, on by default) and refuses a
+-- dead player's with "You can't chat when you're dead!". So what the addon asks
+-- on its own waits while the player is away or dead; clicks still go out.
 local awayNoted = false
 
 -- The 1.12 client has no AFK getter, but it prints a system line both ways.
@@ -360,6 +362,7 @@ end
 
 function TB.CanSendUnasked()
     if TB.AddonCommandChannel and TB.AddonCommandChannel() then return true end
+    if UnitIsDead("player") or UnitIsGhost("player") then return false end
     return not playerIsAway()
 end
 
@@ -719,6 +722,8 @@ end
 
 function TB.RequestServerCapabilities()
     if capabilitiesRequested then return false end
+    capabilitiesOwed = not TB.CanSendUnasked()
+    if capabilitiesOwed then return false end
     capabilitiesRequested = true
     return TB.SendBotCommand("help")
 end
@@ -937,6 +942,7 @@ pf:SetScript("OnUpdate", function()
     pf.elapsed = 0
     local now = (GetTime and GetTime()) or 0
     if TB.UpdateStateTimers then TB.UpdateStateTimers(now) end
+    if capabilitiesOwed then TB.RequestServerCapabilities() end
     if not TortoiseBotsDB or not TortoiseBotsDB.autoPoll then return end
     if not TB.CanSendUnasked() then return end
     local shown = TB.frame and TB.frame:IsVisible()

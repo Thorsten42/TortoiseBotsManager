@@ -3015,6 +3015,31 @@ TB.tabLoot.scripts.OnClick(TB.tabLoot)
 assert(TB.lootFrame:IsVisible(), "the Loot tab shows its page")
 assert(TB.lootRows and table.getn(TB.lootRows) == 14, "the Loot tab owns its scroll rows")
 
+-- A login as a ghost owes the server's capabilities until the player lives.
+;(function()
+    local auto, autoPoll = frames["TortoiseBotsManagerAutoPoll"], TortoiseBotsDB.autoPoll
+    local function tick()
+        now = now + 1
+        this, arg1 = auto, 5
+        auto.scripts.OnUpdate(auto)
+    end
+    TB.SetAddonTransport("none")
+    TortoiseBotsDB.autoPoll = false
+    local before = table.getn(sent)
+    ghostUnits.player = true
+    assert(TB.RequestServerCapabilities() == false, "a dead player's login request waits")
+    tick()
+    assert(table.getn(sent) == before, "a login while dead sends nothing")
+    ghostUnits.player = nil
+    tick()
+    assert(table.getn(sent) == before + 1 and sent[before + 1] == ".bot help",
+        "the capabilities are asked for once alive, auto-poll on or off")
+    tick()
+    assert(table.getn(sent) == before + 1, "and only once")
+    TortoiseBotsDB.autoPoll = autoPoll
+    TB.SetAddonTransport("party")
+end)()
+
 -- Catch-up on login starts from the stored cursor.
 event, arg1 = "PLAYER_LOGIN", nil
 coreFrame.scripts.OnEvent(coreFrame)
@@ -6190,8 +6215,9 @@ end)();
     itemCache[12640] = nil
 end)()
 
--- What the addon asks on its own waits while the player is away: a chat line
--- would end AFK. A click still goes out.
+-- What the addon asks on its own waits while the player is away or dead: a chat
+-- line would end AFK, and the client refuses a dead player's with a red error.
+-- A click still goes out.
 ;(function()
     MARKED_AFK, MARKED_AFK_MESSAGE = "You are now AFK.", "You are now AFK: %s"
     CLEARED_AFK = "You are no longer AFK."
@@ -6244,6 +6270,24 @@ end)()
     assert(polls(autoPoll) == 0, "the AFK getter holds the auto-poll")
     UnitIsAFK = nil
     system("You are no longer AFK.")
+
+    TB.OnSystemMessage("TBM:CAPS|claimed-roster,guild-orders")
+    TB.ShowTab("guild")
+    local function orderTick()
+        TB._lastOrderListAt = now - 31
+        TB.OrderPollTick()
+    end
+    for _, units in ipairs({ deadUnits, ghostUnits }) do
+        units.player = true
+        assert(polls(autoPoll) == 0, "a dead player's auto-poll must not raise the chat error")
+        assert(polls(orderTick) == 0, "nor the order list's refresh")
+        TB.RequestPollSoon(1)
+        assert(polls(function() tick(followUp) end) == 0, "nor a follow-up poll")
+        units.player = nil
+        assert(polls(function() tick(followUp) end) == 1, "the follow-up poll goes out once alive")
+        assert(polls(orderTick) == 1, "the order list's refresh resumes once alive")
+        assert(polls(autoPoll) == 1, "the auto-poll resumes once alive")
+    end
     idle()
 end)()
 
