@@ -331,7 +331,7 @@ local function createWindow()
     win:SetScript("OnUpdate", function()
         local t = now()
         if t - lastRefresh >= REFRESH_EVERY then TB.RefreshActiveOrders() end
-        if t - lastList >= LIST_EVERY then
+        if t - lastList >= LIST_EVERY and TB.CanSendUnasked() then
             lastList = t
             if TB.RequestOrderList then TB.RequestOrderList() end
         end

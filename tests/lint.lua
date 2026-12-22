@@ -66,6 +66,8 @@ local WOW_GLOBALS = set({
     "GetTime", "GetCursorPosition", "GetScreenHeight", "GetScreenWidth", "GetRealZoneText",
     "GetZoneText", "IsInInstance", "IsShiftKeyDown", "PlaySound", "SendAddonMessage",
     "SendChatMessage",
+    -- AFK: the client's own system lines, and ClassicAPI's getter (nil without that DLL)
+    "MARKED_AFK", "MARKED_AFK_MESSAGE", "CLEARED_AFK", "UnitIsAFK",
     -- key bindings (C API plus FrameXML UIParent.lua)
     "GetBindingKey", "GetBindingText",
     -- dropdown menus (UIDropDownMenu.lua)

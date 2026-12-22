@@ -6190,6 +6190,63 @@ end)();
     itemCache[12640] = nil
 end)()
 
+-- What the addon asks on its own waits while the player is away: a chat line
+-- would end AFK. A click still goes out.
+;(function()
+    MARKED_AFK, MARKED_AFK_MESSAGE = "You are now AFK.", "You are now AFK: %s"
+    CLEARED_AFK = "You are no longer AFK."
+    local comms = frames["TortoiseBotsManagerCommsFrame"]
+    local auto = frames["TortoiseBotsManagerAutoPoll"]
+    local followUp = frames["TortoiseBotsManagerPollFrame"]
+    local function system(line)
+        event, arg1 = "CHAT_MSG_SYSTEM", line
+        comms.scripts.OnEvent(comms)
+    end
+    local function idle()
+        TB._pollPending, TB._pollQueued = false, false
+        now = now + 60
+    end
+    local function tick(frame)
+        this, arg1 = frame, 5
+        frame.scripts.OnUpdate(frame)
+    end
+    local function polls(run)
+        idle()
+        local before = table.getn(sent)
+        run()
+        return table.getn(sent) - before
+    end
+    local function autoPoll() tick(auto) end
+
+    TortoiseBotsDB.autoPoll = true
+    TB.SetAddonTransport("none")
+    assert(polls(autoPoll) == 1, "the auto-poll asks while the player is there")
+    for _, line in ipairs({ "You are now AFK: Away from Keyboard", "You are now AFK." }) do
+        system(line)
+        assert(polls(autoPoll) == 0, "the auto-poll must not end AFK")
+        assert(polls(function() TB.PollList(true) end) == 1, "a manual refresh still goes out while AFK")
+        TB.RequestPollSoon(1)
+        assert(polls(function() tick(followUp) end) == 0, "a follow-up poll must not end AFK")
+        system("You are no longer AFK.")
+        assert(polls(function() tick(followUp) end) == 1, "the follow-up poll goes out once the player is back")
+        assert(polls(autoPoll) == 1, "the auto-poll resumes after AFK")
+    end
+
+    system("You are now AFK.")
+    TB.SetAddonTransport("party")
+    local addonBefore = table.getn(addonSent)
+    assert(polls(autoPoll) == 0 and table.getn(addonSent) == addonBefore + 1,
+        "over the addon channel the auto-poll goes on while AFK")
+    TB.SetAddonTransport("none")
+    UnitIsAFK = function() return nil end
+    assert(polls(autoPoll) == 1, "the AFK getter, where there is one, wins over the noted lines")
+    UnitIsAFK = function() return 1 end
+    assert(polls(autoPoll) == 0, "the AFK getter holds the auto-poll")
+    UnitIsAFK = nil
+    system("You are no longer AFK.")
+    idle()
+end)()
+
 dofile(root .. "/tests/phase0_tests.lua")()
 
 print("PASS: TortoiseBotsManager regression checks")

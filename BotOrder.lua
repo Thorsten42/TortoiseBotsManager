@@ -2559,6 +2559,7 @@ function TB.OrderPollTick()
     if not TB.HasOrderCapability() then return false end
     if not (TB.guildFrame and TB.guildFrame:IsVisible()) then return false end
     if now() - (TB._lastOrderListAt or 0) < LIST_INTERVAL then return false end
+    if not TB.CanSendUnasked() then return false end
     return TB.RequestOrderList()
 end
 

@@ -755,7 +755,9 @@ function TB.InitComms()
     f:RegisterEvent("CHAT_MSG_WHISPER")
     f:RegisterEvent("CHAT_MSG_ADDON")
     f:SetScript("OnEvent", function()
-        if event == "CHAT_MSG_SYSTEM" then TB.OnSystemMessage(arg1 or "")
+        if event == "CHAT_MSG_SYSTEM" then
+            if TB.NoteAwayMessage then TB.NoteAwayMessage(arg1 or "") end
+            TB.OnSystemMessage(arg1 or "")
         elseif event == "CHAT_MSG_WHISPER" then TB.OnWhisperMessage(arg1 or "", arg2 or "")
         elseif event == "CHAT_MSG_ADDON" then TB.OnAddonMessage(arg1 or "", arg2 or "", arg3 or "", arg4 or "") end
     end)

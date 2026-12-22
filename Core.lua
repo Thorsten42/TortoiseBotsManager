@@ -333,6 +333,36 @@ function TB.CanSend()
     return (now - (lastSend or 0)) >= delay
 end
 
+-- ── Unasked requests ────────────────────────────────────────────────────────
+-- Without the party addon channel a request travels as a chat line, and the
+-- client ends AFK for any chat line (autoClearAFK, on by default). So what the
+-- addon asks on its own waits while the player is away; clicks still go out.
+local awayNoted = false
+
+-- The 1.12 client has no AFK getter, but it prints a system line both ways.
+function TB.NoteAwayMessage(text)
+    if CLEARED_AFK and text == CLEARED_AFK then
+        awayNoted = false
+        return
+    end
+    local marked = MARKED_AFK_MESSAGE or ""
+    local head = (string.find(marked, "%s", 1, true) or 1) - 1
+    if (MARKED_AFK and text == MARKED_AFK)
+        or (head > 0 and string.sub(text or "", 1, head) == string.sub(marked, 1, head)) then
+        awayNoted = true
+    end
+end
+
+local function playerIsAway()
+    if UnitIsAFK then return UnitIsAFK("player") and true or false end -- ClassicAPI
+    return awayNoted
+end
+
+function TB.CanSendUnasked()
+    if TB.AddonCommandChannel and TB.AddonCommandChannel() then return true end
+    return not playerIsAway()
+end
+
 local queueFrame -- lazy
 
 local function ensureQueueFrame()
@@ -756,7 +786,7 @@ function TB.RequestPollSoon(delay)
         pollFrame:SetScript("OnUpdate", function()
             if not this.wait then return end
             this.elapsed = (this.elapsed or 0) + (arg1 or 0)
-            if this.elapsed >= this.wait then
+            if this.elapsed >= this.wait and TB.CanSendUnasked() then
                 this.wait = nil; this.elapsed = 0
                 if this.Hide then this:Hide() end
                 TB.PollList(true)
@@ -908,6 +938,7 @@ pf:SetScript("OnUpdate", function()
     local now = (GetTime and GetTime()) or 0
     if TB.UpdateStateTimers then TB.UpdateStateTimers(now) end
     if not TortoiseBotsDB or not TortoiseBotsDB.autoPoll then return end
+    if not TB.CanSendUnasked() then return end
     local shown = TB.frame and TB.frame:IsVisible()
     local fallbackPanel = (C and C.POLL_PANEL_IV) or 8
     local fallbackHidden = (C and C.POLL_HIDDEN_IV) or 20
